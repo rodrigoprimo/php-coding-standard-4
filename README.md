@@ -93,5 +93,5 @@ The first ignored file is a cache used by PHP CodeSniffer to speed things up,
 the second one allows any developer to adjust configuration locally without touching the versioned file.
 
 For further reading about the CodeSniffer configuration, please refer to
-[the configuration format overview](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Annotated-Ruleset)
-and [the list of configuration options](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Configuration-Options).
+[the configuration format overview](https://github.com/PHPCSStandards/PHP_CodeSniffer/wiki/Annotated-Ruleset)
+and [the list of configuration options](https://github.com/PHPCSStandards/PHP_CodeSniffer/wiki/Configuration-Options).

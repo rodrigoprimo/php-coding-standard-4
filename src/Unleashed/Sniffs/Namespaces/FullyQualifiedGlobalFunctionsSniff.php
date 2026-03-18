@@ -76,7 +76,7 @@ final class FullyQualifiedGlobalFunctionsSniff implements Sniff
      *
      * Code from ForbiddenFunctionsSniff:
      *
-     * @link https://github.com/squizlabs/PHP_CodeSniffer/blob/master/src/Standards/Generic/Sniffs/PHP/ForbiddenFunctionsSniff.php#L118
+     * @link https://github.com/PHPCSStandards/PHP_CodeSniffer/blob/master/src/Standards/Generic/Sniffs/PHP/ForbiddenFunctionsSniff.php#L118
      *
      * @param int $stackPtr
      *
